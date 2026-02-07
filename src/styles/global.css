@@ -1,0 +1,130 @@
+:root {
+  --primary-color: #007BFF;
+  --text-color: #333;
+  --background-color: #f8f9fa;
+  --accent-color: #28a745;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+.header {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 1rem 2rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  display: flex;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--accent-color);
+}
+
+.home-section {
+  padding: 3rem 2rem;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.bio {
+  max-width: 700px;
+  margin: 0 auto 2rem;
+}
+
+.contact {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.portfolio-section {
+  padding: 3rem 2rem;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.project-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-card h2 {
+  margin-top: 0;
+}
+
+.project-actions {
+  margin-top: 1.5rem;
+}
+
+.project-actions a {
+  margin-right: 1rem;
+  text-decoration: none;
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+.project-actions a:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  background-color: var(--primary-color);
+  color: white;
+  text-align: center;
+  padding: 1.5rem 2rem;
+}
+
+@media (min-width: 768px) {
+  .nav-list {
+    justify-content: space-between;
+    flex-direction: row;
+  }
+
+  .nav {
+    justify-content: space-between;
+  }
+
+  .nav-item {
+    flex: 1;
+  }
+
+  .nav-link {
+    flex: 1;
+    text-align: center;
+  }
+}
